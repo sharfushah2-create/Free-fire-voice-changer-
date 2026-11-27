@@ -135,7 +135,10 @@ class MainActivity : Activity() {
         status.text = "Microphone monitoring OFF"
     }
 
+    
     override fun onDestroy() {
         stopAudio()
         super.onDestroy()
     }
+}
+
